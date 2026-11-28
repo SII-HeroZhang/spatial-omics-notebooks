@@ -1,0 +1,4 @@
+interface:
+  display_name: "空间组学分析 Notebook"
+  short_description: "按教程风格制作可逐格运行的空间组学 Notebook，含中文讲解和结果解读"
+  default_prompt: "用 $spatial-omics-notebooks 把这批空间组学数据做成可逐格运行的分析 notebook。"
