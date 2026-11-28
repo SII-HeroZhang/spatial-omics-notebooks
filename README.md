@@ -35,7 +35,7 @@ display(median_by_roi)
 
 ## 安装
 
-仓库为私有，安装需要 GitHub 读取权限。已配置 GitHub 凭据时，可以在 Codex 里输入：
+仓库公开，可直接在 Codex 里输入：
 
 ~~~
 用 $skill-installer 安装 SII-HeroZhang/spatial-omics-notebooks 仓库中
@@ -48,8 +48,7 @@ spatial-omics-notebooks 目录里的 skill。
 spatial_notebook_codex_dir="${CODEX_HOME:-$HOME/.codex}"
 python3 "$spatial_notebook_codex_dir/skills/.system/skill-installer/scripts/install-skill-from-github.py" \
   --repo SII-HeroZhang/spatial-omics-notebooks \
-  --path spatial-omics-notebooks \
-  --method git
+  --path spatial-omics-notebooks
 ```
 
 ## 调用示例
